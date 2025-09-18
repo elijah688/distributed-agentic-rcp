@@ -1,0 +1,10 @@
+[project]
+name = "ag-rpc-two"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "autogen-agentchat>=0.7.4",
+    "autogen-ext[grpc,openai]>=0.7.4",
+]
